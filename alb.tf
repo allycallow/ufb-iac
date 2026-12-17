@@ -184,7 +184,8 @@ module "alb" {
           priority = 2
           conditions = [{
             host_header = {
-              values = ["new-admin.upfrontbeats.com"]
+              # new-admin kept temporarily for cutover; remove once nothing uses it.
+              values = ["api.upfrontbeats.com", "new-admin.upfrontbeats.com"]
             }
           }]
           actions = [{

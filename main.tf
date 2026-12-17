@@ -787,7 +787,7 @@ module "temporal" {
     KAFKA_DDEX_DELIVERIES_TOPIC         = "ufb.ddex_deliveries"
     KAFKA_DDEX_DELIVERY_EVENTS_TOPIC    = "ufb.ddex_delivery_events"
 
-    BACKEND_ENDPOINT = "https://new-admin.upfrontbeats.com"
+    BACKEND_ENDPOINT = "https://api.upfrontbeats.com"
 
     ECS_CLUSTER = module.ecs_cluster.cluster_name
     ECS_SUBNETS = join(",", module.networking.private_subnets)

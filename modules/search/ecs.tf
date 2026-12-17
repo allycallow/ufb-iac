@@ -72,7 +72,7 @@ module "search_task_definition" {
         },
         {
           name  = "BACKEND_API_ENDPOINT"
-          value = "https://new-admin.upfrontbeats.com"
+          value = "https://api.upfrontbeats.com"
         },
         {
           name  = "STAGE"

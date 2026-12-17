@@ -118,7 +118,7 @@ module "airflow_task_definition" {
         },
         {
           name  = "BACKEND_API_ENDPOINT"
-          value = "https://new-admin.upfrontbeats.com/api"
+          value = "https://api.upfrontbeats.com/api"
         },
         {
           name  = "AIRFLOW__METRICS__STATSD_ON"

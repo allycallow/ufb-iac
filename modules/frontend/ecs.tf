@@ -48,7 +48,7 @@ module "frontend_task_definition" {
         },
         {
           "name" : "NEXT_PUBLIC_REACT_APP_ENDPOINT",
-          "value" : "https://new-admin.upfrontbeats.com/graphql"
+          "value" : "https://api.upfrontbeats.com/graphql"
         },
         {
           "name" : "REACT_APP_ENDPOINT",
