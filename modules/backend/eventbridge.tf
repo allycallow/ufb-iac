@@ -71,7 +71,7 @@ resource "aws_sqs_queue_policy" "audio_track_events_dlq" {
 
 resource "aws_cloudwatch_event_api_destination" "audio_track_destination" {
   name                = "${var.name}-audio-track-destination"
-  invocation_endpoint = "https://new-admin.upfrontbeats.com/api/track-processing-events/"
+  invocation_endpoint = "https://api.upfrontbeats.com/api/track-processing-events/"
   http_method         = "POST"
   connection_arn      = aws_cloudwatch_event_connection.audio_track_connection.arn
 }
@@ -180,7 +180,7 @@ resource "aws_sqs_queue_policy" "stripe_events_dlq" {
 
 resource "aws_cloudwatch_event_api_destination" "stripe_events_destination" {
   name                = "${var.name}-stripe-events-destination"
-  invocation_endpoint = "https://new-admin.upfrontbeats.com/api/stripe-events/"
+  invocation_endpoint = "https://api.upfrontbeats.com/api/stripe-events/"
   http_method         = "POST"
   connection_arn      = aws_cloudwatch_event_connection.stripe_events_connection.arn
 }
